@@ -21,7 +21,7 @@ Raw coordinates are source-camera pixels. Calibrated millimetres estimate 2D ima
 Calibration clears when camera/region/cutoff changes or the page is hidden. Temporary tracking loss preserves the baseline: confirm unchanged geometry before resuming. Switching camera requires Start camera again. No treatment-control interface exists.
 
 ## Restart the local server
-From this directory run `python3 -m http.server 8765 --bind 127.0.0.1`, then open http://localhost:8765. Stop the server with Control-C. Python 3 must be installed, or use the bundled runtime launcher included alongside the app.
+From the `prototpe` directory run `python3 -m http.server 8765 --bind 127.0.0.1`, then open http://localhost:8765. Stop the server with Control-C. Python 3 must be installed, or use `prototpe/start.command`.
 
 Reference: https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia
 
