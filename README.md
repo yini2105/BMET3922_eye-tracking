@@ -1,6 +1,6 @@
 # Pupil Lab: Mac camera proof of concept
 
-Open http://localhost:8765 while the local server is running. Safari or Chrome can request camera access from localhost. Select Start camera and approve the browser/macOS camera prompt. A standard USB camera appears after macOS recognises it. Microphone access is never requested.
+The app files are in `pupil_prototype/`. From the repository root, start the local server with `cd pupil_prototype && python3 -m http.server 8765 --bind 127.0.0.1`, then open http://localhost:8765. Safari or Chrome can request camera access from localhost. Select Start camera and approve the browser/macOS camera prompt. A standard USB camera appears after macOS recognises it. Microphone access is never requested.
 
 ## First demonstration
 1. Select Synthetic test. Calibrate while the target is Centred.
@@ -21,7 +21,7 @@ Raw coordinates are source-camera pixels. Calibrated millimetres estimate 2D ima
 Calibration clears when camera/region/cutoff changes or the page is hidden. Temporary tracking loss preserves the baseline: confirm unchanged geometry before resuming. Switching camera requires Start camera again. No treatment-control interface exists.
 
 ## Restart the local server
-From this directory run `python3 -m http.server 8765 --bind 127.0.0.1`, then open http://localhost:8765. Stop the server with Control-C. Python 3 must be installed, or use the bundled runtime launcher included alongside the app.
+From the repository root run `cd pupil_prototype && python3 -m http.server 8765 --bind 127.0.0.1`, then open http://localhost:8765. Stop the server with Control-C. Python 3 must be installed. The `start.command` launcher is in `pupil_prototype/`.
 
 Reference: https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia
 
